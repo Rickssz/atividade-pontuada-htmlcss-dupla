@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Equipe | RL Systems</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='contato.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='equipe.css') }}">
+</head>
+<body>
+    <header>
+        <nav aria-label="Navegação principal">
+            <a class="logo" href="/">
+                <img src="{{ url_for('static', filename='img/logo.png') }}" alt="RL Systems">
+            </a>
+            <div class="links">
+                <a class="link" href="/">Home</a>
+                <a class="link" href="/servicos">Serviços</a>
+                <a class="link" href="/equipe">Equipe</a>
+                <a class="link" href="/portfolio">Portfólio</a>
+                <a class="link" href="/sobre">Sobre</a>
+                <a class="link" href="/contato">Contato</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="equipe">
+        <h1>Nossa equipe</h1>
+        <p>Trabalhamos juntos para transformar ideias em soluções digitais para sua empresa.</p>
+        <ul>
+            <li>Desenvolvimento de sistemas</li>
+            <li>Análise e planejamento</li>
+            <li>Soluções em tecnologia</li>
+        </ul>
+    </main>
+
+    <footer>
+        <p>&copy; {{ data_atual.year }} RL Systems</p>
+    </footer>
+</body>
+</html>

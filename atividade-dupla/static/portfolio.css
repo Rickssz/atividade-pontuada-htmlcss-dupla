@@ -1,0 +1,22 @@
+.portfolio {
+    width: min(600px, 90%);
+    margin: 32px auto;
+    padding: 16px;
+    border-radius: 5px;
+    color: #E2E8F0;
+    background: rgba(89, 235, 216, 0.06);
+    line-height: 1.6;
+}
+
+.portfolio h1 {
+    color: #FFFFFF;
+    text-align: center;
+}
+
+.portfolio ul {
+    padding-left: 24px;
+}
+
+.portfolio li {
+    margin: 10px 0;
+}
