@@ -27,9 +27,7 @@ nav {
 .link {
     color: #E2E8F0;
     padding: 8px 14px;
-    border: 1px solid rgba(89, 235, 216, 0.4);
-    border-radius: 5px;
-    background: rgba(22, 31, 61, 0.72);
+    background: rgba(47, 61, 105, 0.72);
     text-decoration: none;
 }
 
