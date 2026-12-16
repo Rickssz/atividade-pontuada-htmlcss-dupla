@@ -50,6 +50,13 @@ footer p {
     margin: 0;
 }
 
+footer a {
+    border: 0;
+    color: inherit;
+    background: none;
+    text-decoration: none;
+}
+
 .sobre {
     width: min(1060px, 92%);
     margin: 32px auto;
