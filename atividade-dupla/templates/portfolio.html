@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | RL Systems</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='contato.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='portfolio.css') }}">
+</head>
+<body>
+    <header>
+        <nav aria-label="Navegação principal">
+            <a class="logo" href="/">
+                <img src="{{ url_for('static', filename='img/logo.png') }}" alt="RL Systems">
+            </a>
+            <div class="links">
+                <a class="link" href="/">Home</a>
+                <a class="link" href="/servicos">Serviços</a>
+                <a class="link" href="/equipe">Equipe</a>
+                <a class="link" href="/portfolio">Portfólio</a>
+                <a class="link" href="/sobre">Sobre</a>
+                <a class="link" href="/contato">Contato</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="portfolio">
+        <h1>Portfólio</h1>
+        <p>Conheça alguns tipos de soluções que podemos desenvolver:</p>
+        <ul>
+            <li>Sistemas de gestão sob medida</li>
+            <li>Sites e plataformas web</li>
+            <li>Automação de processos</li>
+        </ul>
+    </main>
+
+    <footer>
+        <p>&copy; {{ data_atual.year }} RL Systems</p>
+    </footer>
+</body>
+</html>
