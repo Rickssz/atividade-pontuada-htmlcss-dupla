@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato | RL Systems</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='contato.css') }}">
+</head>
+<body>
+    <header>
+        <nav aria-label="Navegação principal">
+            <a class="logo" href="/">
+                <img src="{{ url_for('static', filename='img/logo.png') }}" alt="RL Systems">
+            </a>
+            <div class="links">
+                <a class="link" href="{{ url_for('index') }}">Home</a>
+                <a class="link" href="{{ url_for('servicos') }}">Serviços</a>
+                <a class="link" href="{{ url_for('equipe') }}">Equipe</a>
+                <a class="link" href="{{ url_for('portfolio') }}">Portfólio</a>
+                <a class="link" href="{{ url_for('sobre') }}">Sobre</a>
+                <a class="link" href="{{ url_for('contato') }}">Contato</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="contato">
+        <h1>Entre em contato</h1>
+        <form>
+            <input name="nome" type="text" placeholder="Seu nome" aria-label="Seu nome" required>
+            <input name="email" type="email" placeholder="Seu e-mail" aria-label="Seu e-mail" required>
+            <textarea name="mensagem" rows="5" placeholder="Sua mensagem" aria-label="Sua mensagem" required></textarea>
+            <button type="button" disabled>Enviar</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; {{ data_atual.year }} RL Systems</p>
+    </footer>
+</body>
+</html>
