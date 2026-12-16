@@ -1,36 +1,38 @@
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RL Systems</title>
-    <link rel="stylesheet" href="../static/index.css">
+    <title>RL Systems | Início</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
 </head>
-
-<body class="body-index">
+<body>
     <header>
-        <a class="logo" href="/">
-            <img src="../static/img/logo.png" alt="logo do RL Systems">
-        </a>
-        
-        <div class="apresentacao">
-            <h1>Bem vindo ao RL Systems!</h1>
-            <p class="texto">RL Systems é uma empresa especializada em soluções de tecnologia da informação, oferecendo serviços de desenvolvimento de software, consultoria em TI e suporte técnico para empresas de diversos setores.</p>
-        </div>
-
-    </header>
-        <nav>
+        <nav aria-label="Navegação principal">
+            <a class="logo" href="/">
+                <img src="{{ url_for('static', filename='img/logo.png') }}" alt="Logo RL Systems">
+            </a>
             <div class="links">
                 <a class="link" href="/">Home</a>
                 <a class="link" href="/servicos">Serviços</a>
                 <a class="link" href="/equipe">Equipe</a>
                 <a class="link" href="/portfolio">Portfólio</a>
-                <a class="link" href="/contato">Contato</a>
                 <a class="link" href="/sobre">Sobre</a>
+                <a class="link" href="/contato">Contato</a>
             </div>
         </nav>
-    <header>
+    </header>
 
+    <main>
+        <section class="apresentacao">
+            <h1>Bem-vindo à RL Systems</h1>
+            <p>
+                Desenvolvemos sistemas e soluções de tecnologia para ajudar sua empresa
+                a trabalhar melhor.
+            </p>
+            <a class="link" href="/servicos">Conheça nossos serviços</a>
+        </section>
+    </main>
 
     <footer>
         <p>&copy; {{ data_atual.year }} RL Systems</p>
